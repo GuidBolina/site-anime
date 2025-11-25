@@ -1,0 +1,39 @@
+[
+{
+    "nome":"Solo Leveling",
+    "descrição":"anime baseado em jogo",
+    "ano": 2023,
+    "link":"https://www.crunchyroll.com/pt-br/"
+},
+{
+    "nome":"Demon Slayer",
+    "descrição":"anime baseado em matar onis",
+    "ano": 2019,
+    "link": "https://www.crunchyroll.com/pt-br/"
+},
+{
+    "nome": "Jujutsu Kaisen",
+    "descrição": "anime sobre feiticeiros que lutam contra maldições",
+    "ano": 2020,
+    "link": "https://www.crunchyroll.com/pt-br/"
+},
+{
+    "nome": "Attack on Titan",
+    "descrição": "a humanidade luta pela sobrevivência contra titãs devoradores de humanos",
+    "ano": 2013,
+    "link": "https://www.crunchyroll.com/pt-br/"
+},
+{
+    "nome": "One Piece",
+    "descrição": "a jornada de Monkey D. Luffy para se tornar o Rei dos Piratas",
+    "ano": 1999,
+    "link": "https://www.crunchyroll.com/pt-br/"
+},
+{
+    "nome": "Chainsaw Man",
+    "descrição": "um jovem que se torna um caçador de demônios com uma serra elétrica",
+    "ano": 2022,
+    "link": "https://www.crunchyroll.com/pt-br/"
+}
+
+]
